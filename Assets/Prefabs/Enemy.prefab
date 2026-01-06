@@ -109,7 +109,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 297761703447499198, guid: 73b1b711c41e5ae48bf2a78ef325da6d, type: 3}
+  m_Sprite: {fileID: -5411314167500015225, guid: 436f75e57a11d7a44a89a69553a3fcf9, type: 3}
   m_Color: {r: 0.6415094, g: 0.6415094, b: 0.6415094, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -158,7 +158,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.31, y: 0.63}
+    oldSize: {x: 0.31, y: 0.64}
     newSize: {x: 0.31, y: 0.63}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -246,7 +246,7 @@ Transform:
   m_GameObject: {fileID: 6906267123326890759}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.021, y: -0.269, z: 0}
+  m_LocalPosition: {x: 0.022, y: -0.13, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -296,7 +296,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: -6810697999950630716, guid: 73b1b711c41e5ae48bf2a78ef325da6d, type: 3}
+  m_Sprite: {fileID: -5286180679089938723, guid: c127d76483823864e9ba8500763b2f72, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
