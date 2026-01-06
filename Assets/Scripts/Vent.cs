@@ -40,10 +40,27 @@ public class Vent : MonoBehaviour
         // 1. 중복 실행 방지
         canUse = false;
 
+        // ▼▼▼ [추가 1] 플레이어 이동 얼리기 (키 입력 차단 & 미끄러짐 방지) ▼▼▼
+        // ※ 주의: 'PlayerController'를 님의 실제 이동 스크립트 이름으로 바꾸세요! 
+        // (예: PlayerMovement, Player, CharacterControl 등)
+        MonoBehaviour playerMoveScript = playerObj.GetComponent<PlayerMovement>();
+
+        if (playerMoveScript != null)
+        {
+            playerMoveScript.enabled = false; // 이동 스크립트 끄기
+        }
+
+        Rigidbody2D rb = playerObj.GetComponent<Rigidbody2D>();
+        if (rb != null)
+        {
+            rb.linearVelocity = Vector2.zero; // 가속도 제거 (제자리에 멈춤)
+        }
+        // ▲▲▲
+
         // 2. 소리 재생
         PlaySoundCustom(ventSound, transform.position, soundVolume, soundSpeed);
 
-        // ▼▼▼ [핵심 수정] 자동 진입(autoEnter)이 아닐 때만 기다림! ▼▼▼
+        // 3. 대기 로직 (자동 진입 아닐 때만)
         if (!autoEnter)
         {
             Debug.Log("수동 진입: 잠시 대기...");
@@ -51,17 +68,15 @@ public class Vent : MonoBehaviour
             // 수동일 때만 플레이어를 잠깐 숨김 (연출)
             if (playerObj != null) playerObj.GetComponent<SpriteRenderer>().enabled = false;
 
-            // 설정한 시간만큼 대기
+            // 설정한 시간만큼 대기 (이때 플레이어는 못 움직임!)
             yield return new WaitForSeconds(teleportDelay);
         }
         else
         {
             Debug.Log("자동 진입: 즉시 이동!");
-            // autoEnter면 대기 시간(yield) 없이 바로 아래 코드로 넘어갑니다.
         }
-        // ▲▲▲
 
-        // 3. 실제 이동 처리
+        // 4. 실제 이동 처리
         if (connectedVent != null && playerObj != null)
         {
             Vector3 positionDifference = connectedVent.transform.position - playerObj.transform.position;
@@ -70,13 +85,20 @@ public class Vent : MonoBehaviour
 
             connectedVent.StartCooldown();
 
-            // 숨겼던 플레이어 다시 보이게 하기 (수동 진입이었을 경우를 대비해 켜줌)
+            // 숨겼던 플레이어 다시 보이게 하기
             playerObj.GetComponent<SpriteRenderer>().enabled = true;
 
             Debug.Log("💨 환풍구 이동 완료!");
         }
 
-        // 4. 쿨타임 시작
+        // ▼▼▼ [추가 2] 이동 끝났으니 조작 다시 허용! ▼▼▼
+        if (playerMoveScript != null)
+        {
+            playerMoveScript.enabled = true; // 이동 스크립트 다시 켜기
+        }
+        // ▲▲▲
+
+        // 5. 쿨타임 시작
         StartCooldown();
     }
 
