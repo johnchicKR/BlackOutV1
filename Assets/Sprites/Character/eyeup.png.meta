@@ -1,0 +1,503 @@
+fileFormatVersion: 2
+guid: b2179f24df46ead4c966fc1a38093f27
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2639645097078468260
+    second: eyeup_0
+  - first:
+      213: -9007559014348291603
+    second: eyeup_1
+  - first:
+      213: 2235173072185903534
+    second: eyeup_2
+  - first:
+      213: -1458233629754035486
+    second: eyeup_3
+  - first:
+      213: -6044258457785044298
+    second: eyeup_4
+  - first:
+      213: -6321065519989192467
+    second: eyeup_5
+  - first:
+      213: 6398037298784608220
+    second: eyeup_6
+  - first:
+      213: -1120996078170332062
+    second: eyeup_7
+  - first:
+      213: 8142609590519069863
+    second: eyeup_8
+  - first:
+      213: -9032583120200568729
+    second: eyeup_9
+  - first:
+      213: -1171051175224765428
+    second: eyeup_10
+  - first:
+      213: 2863205772227971475
+    second: eyeup_11
+  - first:
+      213: -3866469693642830300
+    second: eyeup_12
+  - first:
+      213: 5127106535752805156
+    second: eyeup_13
+  - first:
+      213: -5070275846521730940
+    second: eyeup_14
+  - first:
+      213: -6765454620759747594
+    second: eyeup_15
+  - first:
+      213: -3954922702484727806
+    second: eyeup_16
+  - first:
+      213: -7787359159726273226
+    second: eyeup_17
+  - first:
+      213: -2289136362462816384
+    second: eyeup_18
+  - first:
+      213: -5800373001842179278
+    second: eyeup_19
+  - first:
+      213: -2281556082437534254
+    second: eyeup_20
+  - first:
+      213: 7321475131949092681
+    second: eyeup_21
+  - first:
+      213: 5571400612208135218
+    second: eyeup_22
+  - first:
+      213: -4398142218171868671
+    second: eyeup_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: eyeup_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 472
+        width: 166
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aea678fa37e1a420800000000000000
+      internalID: 2639645097078468260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eyeup_2
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 477
+        width: 165
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea9c823111ee40f10800000000000000
+      internalID: 2235173072185903534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eyeup_4
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 482
+        width: 171
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2721dd4fa7e1ca0800000000000000
+      internalID: -6044258457785044298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eyeup_6
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 335
+        width: 168
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf91c566056ac850800000000000000
+      internalID: 6398037298784608220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eyeup_8
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 335
+        width: 173
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7acf39bf74c500170800000000000000
+      internalID: 8142609590519069863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eyeup_10
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 335
+        width: 167
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c049cee19279fbfe0800000000000000
+      internalID: -1171051175224765428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eyeup_12
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 184
+        width: 162
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e0b9f8c4a875ac0800000000000000
+      internalID: -3866469693642830300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eyeup_14
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 185
+        width: 162
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48844d62bf2c2a9b0800000000000000
+      internalID: -5070275846521730940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eyeup_16
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 185
+        width: 161
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208154491ca4d19c0800000000000000
+      internalID: -3954922702484727806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eyeup_18
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 34
+        width: 168
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08759f05b9a5b30e0800000000000000
+      internalID: -2289136362462816384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eyeup_20
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 29
+        width: 171
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ddcd2bc4d84650e0800000000000000
+      internalID: -2281556082437534254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: eyeup_22
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 24
+        width: 171
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c4f089657915d40800000000000000
+      internalID: 5571400612208135218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 182e18b02a8913644b67b0dfb2479e1b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      eyeup_0: 2639645097078468260
+      eyeup_1: -9007559014348291603
+      eyeup_10: -1171051175224765428
+      eyeup_11: 2863205772227971475
+      eyeup_12: -3866469693642830300
+      eyeup_13: 5127106535752805156
+      eyeup_14: -5070275846521730940
+      eyeup_15: -6765454620759747594
+      eyeup_16: -3954922702484727806
+      eyeup_17: -7787359159726273226
+      eyeup_18: -2289136362462816384
+      eyeup_19: -5800373001842179278
+      eyeup_2: 2235173072185903534
+      eyeup_20: -2281556082437534254
+      eyeup_21: 7321475131949092681
+      eyeup_22: 5571400612208135218
+      eyeup_23: -4398142218171868671
+      eyeup_3: -1458233629754035486
+      eyeup_4: -6044258457785044298
+      eyeup_5: -6321065519989192467
+      eyeup_6: 6398037298784608220
+      eyeup_7: -1120996078170332062
+      eyeup_8: 8142609590519069863
+      eyeup_9: -9032583120200568729
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
